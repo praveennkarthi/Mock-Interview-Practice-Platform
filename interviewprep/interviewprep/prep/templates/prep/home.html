@@ -1,0 +1,19 @@
+{% extends "prep/base.html" %}
+{% block content %}
+<h2>Mock Interview Practice</h2>
+<p class="muted">Oru topic select pannunga. 5 random questions varum. Answer type pannunga, keyword matching vachu score kidaikkum.</p>
+<div class="grid">
+  {% for c in categories %}
+  <div class="card">
+    <h3>{{ c.name }}</h3>
+    <p class="muted">{{ c.q_count }} questions</p>
+    {% if c.avg_score is not None %}
+      <p class="muted">Average score: {{ c.avg_score|floatformat:1 }}%</p>
+    {% endif %}
+    {% if c.q_count %}<a class="btn" href="{% url 'quiz' c.pk %}">Start</a>{% endif %}
+  </div>
+  {% empty %}
+  <div class="card">Questions illa. Terminal-la <code>python manage.py seed_questions</code> run pannunga.</div>
+  {% endfor %}
+</div>
+{% endblock %}

@@ -1,0 +1,31 @@
+{% extends "prep/base.html" %}
+{% block title %}My Progress{% endblock %}
+{% block content %}
+<h2>My Progress</h2>
+
+<div class="card">
+  <h3>Topic-wise average (weakest first)</h3>
+  {% for c in by_category %}
+    <p>{{ c.name }}: <strong>{{ c.avg_score|floatformat:1 }}%</strong> <span class="muted">({{ c.tries }} attempts)</span></p>
+    <div class="bar"><div style="width: {{ c.avg_score|floatformat:0 }}%"></div></div>
+  {% empty %}
+    <p class="muted">Innum edhuvum attempt panala.</p>
+  {% endfor %}
+</div>
+
+<div class="card">
+  <h3>Recent attempts</h3>
+  <table>
+    <tr><th>Date</th><th>Topic</th><th>Score</th><th>Verdict</th><th></th></tr>
+    {% for a in attempts %}
+    <tr>
+      <td>{{ a.created_at|date:"d M, h:i A" }}</td>
+      <td>{{ a.category.name }}</td>
+      <td>{{ a.score }}%</td>
+      <td>{{ a.verdict }}</td>
+      <td><a href="{% url 'result' a.pk %}">View</a></td>
+    </tr>
+    {% endfor %}
+  </table>
+</div>
+{% endblock %}

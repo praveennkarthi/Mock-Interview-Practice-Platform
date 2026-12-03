@@ -1,0 +1,17 @@
+{% extends "prep/base.html" %}
+{% block title %}{{ category.name }} Quiz{% endblock %}
+{% block content %}
+<h2>{{ category.name }} Interview Round</h2>
+<p class="muted">Ovvoru answer-um 2-3 sentence-la, technical words use panni ezhudhunga.</p>
+<form method="post">
+  {% csrf_token %}
+  {% for q in questions %}
+  <div class="card">
+    <input type="hidden" name="question_ids" value="{{ q.pk }}">
+    <strong>Q{{ forloop.counter }}. {{ q.text }}</strong>
+    <textarea name="answer_{{ q.pk }}" placeholder="Unga answer inga..."></textarea>
+  </div>
+  {% endfor %}
+  <button class="btn" type="submit">Submit answers</button>
+</form>
+{% endblock %}

@@ -1,0 +1,23 @@
+{% extends "prep/base.html" %}
+{% block title %}Result{% endblock %}
+{% block content %}
+<div class="card">
+  <p class="muted">{{ attempt.category.name }} round, {{ attempt.created_at|date:"d M Y, h:i A" }}</p>
+  <div class="score {{ attempt.verdict_class }}">{{ attempt.score }}%</div>
+  <p><strong>{{ attempt.verdict }}</strong></p>
+  <a class="btn" href="{% url 'quiz' attempt.category.pk %}">Try again</a>
+</div>
+
+{% for r in records %}
+<div class="card">
+  <strong>Q{{ forloop.counter }}. {{ r.question.text }}</strong>
+  <p class="muted">Your answer: {{ r.user_answer|default:"(blank)" }}</p>
+  <p>Score: <strong>{{ r.score }}%</strong></p>
+  <div>
+    {% for k in r.matched_list %}<span class="chip ok">{{ k }}</span>{% endfor %}
+    {% for k in r.missed_list %}<span class="chip no">{{ k }}</span>{% endfor %}
+  </div>
+  <p class="muted"><strong>Model answer:</strong> {{ r.question.model_answer }}</p>
+</div>
+{% endfor %}
+{% endblock %}
