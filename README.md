@@ -71,6 +71,20 @@ Mock-Interview-Practice-Platform/
 
 Go to `http://127.0.0.1:8000/admin/` and log in with the superuser account to add interview questions and expected keywords.
 
+## Screenshots
+
+### Home Page
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5bc8ed70-eb8c-4bd7-a49d-25da1b874da2" />
+http://127.0.0.1:8000/
+
+### Question Page
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/aa55567a-bd2d-444c-908b-7f8d892f1d55" />
+http://127.0.0.1:8000/quiz/1/
+
+### Result and Feedback Page
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8adca95d-838a-4c6f-b7d2-0f76fd5f0053" />
+http://127.0.0.1:8000/result/1/
+
 ## Author
 
 **Praveen K** – Bangalore
