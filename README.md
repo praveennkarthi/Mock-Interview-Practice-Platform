@@ -74,15 +74,15 @@ Go to `http://127.0.0.1:8000/admin/` and log in with the superuser account to ad
 ## Screenshots
 
 ### Home Page
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5bc8ed70-eb8c-4bd7-a49d-25da1b874da2" />
+<img width="1600" height="863" alt="WhatsApp Image 2026-12-04 at 6 41 40 PM" src="https://github.com/user-attachments/assets/0b0ba7e6-bc12-4535-84a8-42cf1a4e3153" />
 http://127.0.0.1:8000/
 
 ### Question Page
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/aa55567a-bd2d-444c-908b-7f8d892f1d55" />
+<img width="1600" height="860" alt="WhatsApp Image 2026-12-04 at 6 47 12 PM" src="https://github.com/user-attachments/assets/5123257f-a7a0-42cd-ae67-823d0db81403" />
 http://127.0.0.1:8000/quiz/1/
 
 ### Result and Feedback Page
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8adca95d-838a-4c6f-b7d2-0f76fd5f0053" />
+<img width="1600" height="862" alt="WhatsApp Image 2026-12-04 at 6 48 08 PM" src="https://github.com/user-attachments/assets/377f07ae-0ee2-4fbf-9e2d-1ebf5fd4abad" />
 http://127.0.0.1:8000/result/1/
 
 ## Author
