@@ -1,4 +1,4 @@
-# InterviewPrep 🎤 – Mock Interview Practice Platform
+# InterviewPrep  – Mock Interview Practice Platform
 
 A Django-based mock interview practice web application where users can answer interview questions and get instant feedback through keyword-based answer scoring.
 
