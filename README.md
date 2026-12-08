@@ -67,11 +67,4 @@ Mock-Interview-Practice-Platform/
 
 7. Open `http://127.0.0.1:8000/` in your browser
 
-## Admin Panel
 
-Go to `http://127.0.0.1:8000/admin/` and log in with the superuser account to add interview questions and expected keywords.
-
-## Author
-
-**Praveen K** – Bangalore
-GitHub: [praveennkarthi](https://github.com/praveennkarthi)
